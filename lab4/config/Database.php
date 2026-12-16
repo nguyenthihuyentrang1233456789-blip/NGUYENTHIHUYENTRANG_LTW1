@@ -5,7 +5,7 @@ class Database
     private string $host = "localhost";
     private string $username = "root";
     private string $password = "";
-    private string $database = "nguyenthihuyentrang_mybd1";
+    private string $database = "nguyenthihuyentrang_mydb1";
 
     public function getConnection()
     {

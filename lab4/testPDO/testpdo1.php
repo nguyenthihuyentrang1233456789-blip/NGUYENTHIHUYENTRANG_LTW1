@@ -3,7 +3,7 @@ header("Content-Type: text/html; charset=utf-8");
 
 $host = "localhost";
 $port = 3306;
-$database = "huynhanhtai_mydb1";
+$database = "nguyenthihuyentrang_mydb1";
 $username = "root";
 $password = "";
 
